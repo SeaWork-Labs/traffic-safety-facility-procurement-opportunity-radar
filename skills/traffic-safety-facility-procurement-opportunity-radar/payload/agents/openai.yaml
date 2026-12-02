@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "交安设施招投标采购机会雷达"
+display_name_en: "Traffic Safety Facility Procurement Radar"
+short_description: "查询交安设施领域招投标采购机会"
+description: "查询交通安全设施、护栏、标志标线、隔离设施、防撞设施、照明和智能交通等领域招投标采购机会，按设施范围、建设内容、资质、工期、养护期限或交付和金额口径整理。"
+default_prompt: "使用 $traffic-safety-facility-procurement-opportunity-radar 查询交安设施招投标采购机会，并保留交安设施范围、建设内容、资质、工期、养护期限或交付和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天交安设施领域招投标采购项目，先看第1页。"
+  - "查广东护栏、标志标线、隔离设施和智能交通采购机会。"
+  - "分析近6个月交安设施项目中标线索，说明交安设施范围、采购阶段、资质、工期或交付和金额口径。"
+examples_en:
+  - "Find nationwide slope stabilization and landslide control procurement tenders from the past 30 days, starting with page one."
+  - "Find guardrail, traffic sign and marking, roadside barrier, and intelligent traffic procurement opportunities in Guangdong."
+  - "Analyze six months of traffic safety facility procurement awards by scope, procurement stage, qualifications, schedule or delivery, and amount basis."
+interface:
+  display_name: "交安设施招投标采购机会雷达"
+  short_description: "查询交安设施领域招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $traffic-safety-facility-procurement-opportunity-radar 查询交安设施招投标采购机会。"
